@@ -38,7 +38,7 @@
 
 ## C 
 
-- [yung-megafone/OpenGD77-AES256](https://github.com/yung-megafone/OpenGD77-AES256) - OpenGD77 Fork that supports TYT AES256 Encryption
+- [yung-megafone/OpenTYT](https://github.com/yung-megafone/OpenTYT) - OpenGD77 Fork that supports TYT AES256 Encryption
 - [PSP-Arkfive/FasterARK](https://github.com/PSP-Arkfive/FasterARK) - ARK loader/installer for PSP/Vita.
 - [PSP-Arkfive/ARK-5](https://github.com/PSP-Arkfive/ARK-5) - Next Generation Custom Firmware for PSP and Vita's ePSP
 - [yung-megafone/What-The-Flock](https://github.com/yung-megafone/What-The-Flock) - What The Flock is an ESP32 based scanner built on the Espressif IoT Development Framework (ESP-IDF). It is designed to identify and log radio signatures associated with Flock Surveillance cameras. Thi
