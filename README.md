@@ -115,7 +115,7 @@
 - [sharsil/mailcat](https://github.com/sharsil/mailcat) - Find existing email addresses by nickname using API/SMTP checking methods without user notification. Please, don't hesitate to improve cat's job! 🐱🔎 📬
 - [khast3x/h8mail](https://github.com/khast3x/h8mail) - Email OSINT & Password breach hunting tool, locally or using premium services. Supports chasing down related email
 - [laramies/theHarvester](https://github.com/laramies/theHarvester) - E-mails, subdomains and names Harvester - OSINT
-- [yung-megafone/Epstein-Files](https://github.com/yung-megafone/Epstein-Files) - Public archive index for the DOJ Epstein Files releases (Datasets 1–12), aggregating official downloads, community mirrors, torrent magnets, and integrity verification to ensure long-term accessibilit
+- [yung-megafone/Epstein-Files](https://github.com/yung-megafone/Epstein-Files) - A community index of every known download source for the Epstein Files data sets released by the U.S. Department of Justice. The data sets are preserved as released, except for documented recoveries.
 - [epstein-docs/epstein-docs.github.io](https://github.com/epstein-docs/epstein-docs.github.io) - 
 - [decompiler-explorer/decompiler-explorer](https://github.com/decompiler-explorer/decompiler-explorer) - Decompiler Explorer! Compare tools on the forefront of static analysis, now in your web browser!
 - [degenai/Dataset9](https://github.com/degenai/Dataset9) - An attempt to index the (obsfucated) Dataset 9 Files in the DOJ page to audit completeness
@@ -138,7 +138,7 @@
 
 ## TypeScript 
 
-- [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/GkcryMnJDM
+- [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
 - [deshanj-eimsky/ObscuraX](https://github.com/deshanj-eimsky/ObscuraX) - ObscuraX is a modern media privacy toolkit for masking faces, blurring sensitive regions, and applying filters to images and videos. It features real-time preview, video playback with masking overlays
 - [stats-organization/github-stats-extended](https://github.com/stats-organization/github-stats-extended) - Dynamically generate GitHub stats for your READMEs.
 - [FoggedLens/deflockhopper_maps](https://github.com/FoggedLens/deflockhopper_maps) - DeFlock Maps - Privacy-focused map application visualizing ALPR camera locations and calculating camera-avoidance routes - provided by FlockHopper
