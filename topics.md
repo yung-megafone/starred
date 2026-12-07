@@ -19,6 +19,7 @@
 - [cybersecurity](#cybersecurity)
 - [downloader](#downloader)
 - [dsh-plugin](#dsh-plugin)
+- [education](#education)
 - [embedded](#embedded)
 - [framework](#framework)
 - [gis](#gis)
@@ -52,6 +53,7 @@
 - [security](#security)
 - [terminal](#terminal)
 - [typescript](#typescript)
+- [verilog](#verilog)
 - [website](#website)
 
 ## agent-skills 
@@ -118,6 +120,10 @@
 
 - [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
 
+## education 
+
+- [logisim-evolution/logisim-evolution](https://github.com/logisim-evolution/logisim-evolution) - Digital logic design tool and simulator
+
 ## embedded 
 
 - [yung-megafone/PulsPI](https://github.com/yung-megafone/PulsPI) - State-driven environmental and system monitor for Raspberry Pi Pico / Pico W with local LCD output, runtime command control, and extensible output logic.
@@ -146,6 +152,7 @@
 
 ## hacktoberfest 
 
+- [OpenRTX/OpenRTX](https://github.com/OpenRTX/OpenRTX) - Modular Open Source Radio Firmware
 - [OpenRTX/openrtx.github.io](https://github.com/OpenRTX/openrtx.github.io) - 
 - [chrislgarry/Apollo-11](https://github.com/chrislgarry/Apollo-11) - Original Apollo 11 Guidance Computer (AGC) source code for the command and lunar modules.
 - [LawnchairLauncher/lawnchair](https://github.com/LawnchairLauncher/lawnchair) - No clever tagline needed.
@@ -203,6 +210,7 @@
 
 ## open-source 
 
+- [OpenRTX/OpenRTX](https://github.com/OpenRTX/OpenRTX) - Modular Open Source Radio Firmware
 - [MattCheramie/GopherTrunk](https://github.com/MattCheramie/GopherTrunk) - Pure-Go, cross-platform RTL-SDR scanner and audio processing toolkit.
 
 ## osint 
@@ -215,7 +223,9 @@
 
 ## others 
 
-- [yung-megafone/OpenTYT](https://github.com/yung-megafone/OpenTYT) - OpenGD77 Fork that supports TYT AES256 Encryption
+- [x0rro/xombe](https://github.com/x0rro/xombe) - open AMBE voice codec for D-STAR and DMR
+- [yung-megafone/FSP.DMRCrack](https://github.com/yung-megafone/FSP.DMRCrack) - GPU-accelerated ARC4 40-bit key recovery for DMR Enhanced Privacy. CUDA (NVIDIA) and ROCm/HIP (AMD). Windows GUI + Linux CLI.
+- [yung-megafone/OpenTYT](https://github.com/yung-megafone/OpenTYT) - OpenGD77 Fork that supports TYT and Universal AES256, as well as Motorola and TYT EP
 - [USA-RedDragon/dmrgo](https://github.com/USA-RedDragon/dmrgo) - Decode and encode DMR (Digital Mobile Radio) bursts and PDUs as defined in ETSI TS 102 361
 - [MotorolaHashGenerator/MotorolaHashGenerator.github.io](https://github.com/MotorolaHashGenerator/MotorolaHashGenerator.github.io) - Генератор Хешів та Ключів для Motorola радіостанцій
 - [PSP-Arkfive/FasterARK](https://github.com/PSP-Arkfive/FasterARK) - ARK loader/installer for PSP/Vita.
@@ -313,6 +323,10 @@
 ## typescript 
 
 - [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
+
+## verilog 
+
+- [logisim-evolution/logisim-evolution](https://github.com/logisim-evolution/logisim-evolution) - Digital logic design tool and simulator
 
 ## website 
 
