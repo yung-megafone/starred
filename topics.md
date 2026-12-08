@@ -21,6 +21,7 @@
 - [dsh-plugin](#dsh-plugin)
 - [education](#education)
 - [embedded](#embedded)
+- [emulator](#emulator)
 - [framework](#framework)
 - [gis](#gis)
 - [go](#go)
@@ -128,6 +129,10 @@
 
 - [yung-megafone/PulsPI](https://github.com/yung-megafone/PulsPI) - State-driven environmental and system monitor for Raspberry Pi Pico / Pico W with local LCD output, runtime command control, and extensible output logic.
 
+## emulator 
+
+- [bellx2/icr30_emulator](https://github.com/bellx2/icr30_emulator) - IC-R30 emulator: the radio's own CPU (RX64M) and DSP (C5517) firmware on simulators
+
 ## framework 
 
 - [GainSec/BirdShot](https://github.com/GainSec/BirdShot) - The all-in-one offensive tool suite for all things Flock Safety. Built from the 55 vulnerabilities Jon 'GainSec' Gaines found across Flock Safety's Raven (Gunshot Detection), Picard/Bravo (Edge Comput
@@ -223,6 +228,8 @@
 
 ## others 
 
+- [OpenBLIP25/blip25-vocoder](https://github.com/OpenBLIP25/blip25-vocoder) - P25 voice codec: full-rate (Phase 1) and half-rate (Phase 2) encode/decode, wire formats, and parametric rate conversion. Bit-exact with the reference vocoder. Patent-encumbered — read PATENT_NOTICE.m
+- [travisgoodspeed/md380tools](https://github.com/travisgoodspeed/md380tools) - Firmware patches for the TYT-MD380 handheld radio.
 - [x0rro/xombe](https://github.com/x0rro/xombe) - open AMBE voice codec for D-STAR and DMR
 - [yung-megafone/FSP.DMRCrack](https://github.com/yung-megafone/FSP.DMRCrack) - GPU-accelerated ARC4 40-bit key recovery for DMR Enhanced Privacy. CUDA (NVIDIA) and ROCm/HIP (AMD). Windows GUI + Linux CLI.
 - [yung-megafone/OpenTYT](https://github.com/yung-megafone/OpenTYT) - OpenGD77 Fork that supports TYT and Universal AES256, as well as Motorola and TYT EP
