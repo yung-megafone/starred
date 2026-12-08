@@ -38,6 +38,7 @@
 
 ## C 
 
+- [travisgoodspeed/md380tools](https://github.com/travisgoodspeed/md380tools) - Firmware patches for the TYT-MD380 handheld radio.
 - [x0rro/xombe](https://github.com/x0rro/xombe) - open AMBE voice codec for D-STAR and DMR
 - [OpenRTX/OpenRTX](https://github.com/OpenRTX/OpenRTX) - Modular Open Source Radio Firmware
 - [yung-megafone/FSP.DMRCrack](https://github.com/yung-megafone/FSP.DMRCrack) - GPU-accelerated ARC4 40-bit key recovery for DMR Enhanced Privacy. CUDA (NVIDIA) and ROCm/HIP (AMD). Windows GUI + Linux CLI.
@@ -56,6 +57,7 @@
 
 ## C++ 
 
+- [bellx2/icr30_emulator](https://github.com/bellx2/icr30_emulator) - IC-R30 emulator: the radio's own CPU (RX64M) and DSP (C5517) firmware on simulators
 - [ValveSoftware/source-sdk-2013](https://github.com/ValveSoftware/source-sdk-2013) - The 2013 edition of the Source SDK
 - [GDRETools/gdsdecomp](https://github.com/GDRETools/gdsdecomp) - Godot reverse engineering tools
 - [Luca1991/NDSFactory](https://github.com/Luca1991/NDSFactory) - Unpack & Repack Nintendo DS Roms (.nds)
@@ -134,6 +136,7 @@
 
 ## Rust 
 
+- [OpenBLIP25/blip25-vocoder](https://github.com/OpenBLIP25/blip25-vocoder) - P25 voice codec: full-rate (Phase 1) and half-rate (Phase 2) encode/decode, wire formats, and parametric rate conversion. Bit-exact with the reference vocoder. Patent-encumbered — read PATENT_NOTICE.m
 - [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code) - An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.
 
 ## Shell 
