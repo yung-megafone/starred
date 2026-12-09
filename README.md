@@ -38,6 +38,7 @@
 
 ## C 
 
+- [va3bpf/OpenDMR](https://github.com/va3bpf/OpenDMR) - Open-source replacement firmware for the Baofeng DM-32 / DM-32UV DMR radio
 - [travisgoodspeed/md380tools](https://github.com/travisgoodspeed/md380tools) - Firmware patches for the TYT-MD380 handheld radio.
 - [x0rro/xombe](https://github.com/x0rro/xombe) - open AMBE voice codec for D-STAR and DMR
 - [OpenRTX/OpenRTX](https://github.com/OpenRTX/OpenRTX) - Modular Open Source Radio Firmware
