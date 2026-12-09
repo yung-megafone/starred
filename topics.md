@@ -228,6 +228,7 @@
 
 ## others 
 
+- [va3bpf/OpenDMR](https://github.com/va3bpf/OpenDMR) - Open-source replacement firmware for the Baofeng DM-32 / DM-32UV DMR radio
 - [OpenBLIP25/blip25-vocoder](https://github.com/OpenBLIP25/blip25-vocoder) - P25 voice codec: full-rate (Phase 1) and half-rate (Phase 2) encode/decode, wire formats, and parametric rate conversion. Bit-exact with the reference vocoder. Patent-encumbered — read PATENT_NOTICE.m
 - [travisgoodspeed/md380tools](https://github.com/travisgoodspeed/md380tools) - Firmware patches for the TYT-MD380 handheld radio.
 - [x0rro/xombe](https://github.com/x0rro/xombe) - open AMBE voice codec for D-STAR and DMR
