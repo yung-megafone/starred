@@ -228,13 +228,13 @@
 
 ## others 
 
+- [tylerwatt12/Open25-DM32](https://github.com/tylerwatt12/Open25-DM32) - P25 firmware for the Baofeng DM-32UV
 - [MAVProxyUser/BaoFengMemoryCorruption](https://github.com/MAVProxyUser/BaoFengMemoryCorruption) - µC/OS-III (MicroC/OS-III)
 - [va3bpf/OpenDMR](https://github.com/va3bpf/OpenDMR) - Open-source replacement firmware for the Baofeng DM-32 / DM-32UV DMR radio
 - [OpenBLIP25/blip25-vocoder](https://github.com/OpenBLIP25/blip25-vocoder) - P25 voice codec: full-rate (Phase 1) and half-rate (Phase 2) encode/decode, wire formats, and parametric rate conversion. Bit-exact with the reference vocoder. Patent-encumbered — read PATENT_NOTICE.m
 - [travisgoodspeed/md380tools](https://github.com/travisgoodspeed/md380tools) - Firmware patches for the TYT-MD380 handheld radio.
 - [x0rro/xombe](https://github.com/x0rro/xombe) - open AMBE voice codec for D-STAR and DMR
-- [yung-megafone/FSP.DMRCrack](https://github.com/yung-megafone/FSP.DMRCrack) - GPU-accelerated ARC4 40-bit key recovery for DMR Enhanced Privacy. CUDA (NVIDIA) and ROCm/HIP (AMD). Windows GUI + Linux CLI.
-- [yung-megafone/OpenTYT](https://github.com/yung-megafone/OpenTYT) - OpenGD77 Fork that supports TYT and Universal AES256, as well as Motorola and TYT EP
+- [yung-megafone/OpenTYT-Public](https://github.com/yung-megafone/OpenTYT-Public) - OpenGD77 Fork that supports TYT and Universal AES256, as well as Motorola and TYT EP
 - [USA-RedDragon/dmrgo](https://github.com/USA-RedDragon/dmrgo) - Decode and encode DMR (Digital Mobile Radio) bursts and PDUs as defined in ETSI TS 102 361
 - [MotorolaHashGenerator/MotorolaHashGenerator.github.io](https://github.com/MotorolaHashGenerator/MotorolaHashGenerator.github.io) - Генератор Хешів та Ключів для Motorola радіостанцій
 - [PSP-Arkfive/FasterARK](https://github.com/PSP-Arkfive/FasterARK) - ARK loader/installer for PSP/Vita.
