@@ -38,12 +38,13 @@
 
 ## C 
 
+- [va3bpf/p25-core](https://github.com/va3bpf/p25-core) - APCO P25 Phase 1 IMBE vocoder and common air interface in C, used by OpenDMR (Baofeng DM-32UV) · P25 Phase 1 IMBE 声码器和空中接口（C），用于 OpenDMR
 - [tylerwatt12/Open25-DM32](https://github.com/tylerwatt12/Open25-DM32) - P25 firmware for the Baofeng DM-32UV
 - [va3bpf/OpenDMR](https://github.com/va3bpf/OpenDMR) - Open-source replacement firmware for the Baofeng DM-32 / DM-32UV DMR radio
 - [travisgoodspeed/md380tools](https://github.com/travisgoodspeed/md380tools) - Firmware patches for the TYT-MD380 handheld radio.
 - [x0rro/xombe](https://github.com/x0rro/xombe) - open AMBE voice codec for D-STAR and DMR
 - [OpenRTX/OpenRTX](https://github.com/OpenRTX/OpenRTX) - Modular Open Source Radio Firmware
-- [yung-megafone/OpenTYT-Public](https://github.com/yung-megafone/OpenTYT-Public) - OpenGD77 Fork that supports TYT and Universal AES256, as well as Motorola and TYT EP
+- [yung-megafone/OpenTYT-Public](https://github.com/yung-megafone/OpenTYT-Public) - ⏸ Paused pending BIS review. OpenGD77 fork for the TYT MD-UV390 Plus with TYT/Universal AES-256 and Motorola Enhanced Privacy (RC4).
 - [PSP-Arkfive/FasterARK](https://github.com/PSP-Arkfive/FasterARK) - ARK loader/installer for PSP/Vita.
 - [PSP-Arkfive/ARK-5](https://github.com/PSP-Arkfive/ARK-5) - Next Generation Custom Firmware for PSP and Vita's ePSP
 - [yung-megafone/FlockFinder](https://github.com/yung-megafone/FlockFinder) - What The Flock is an ESP32 based scanner built on the Espressif IoT Development Framework (ESP-IDF). It is designed to identify and log radio signatures associated with Flock Surveillance cameras. Thi
