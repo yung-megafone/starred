@@ -228,6 +228,9 @@
 
 ## others 
 
+- [x27/RxPy](https://github.com/x27/RxPy) - Renesas RXv1/2 architecture processor module for IDA Pro
+- [x27/rx63](https://github.com/x27/rx63) - IDA processor module for Renesas RX63 MCU
+- [x27/CFT](https://github.com/x27/CFT) - Custom Firmware Tuner for Uniden Scanners
 - [va3bpf/p25-core](https://github.com/va3bpf/p25-core) - APCO P25 Phase 1 IMBE vocoder and common air interface in C, used by OpenDMR (Baofeng DM-32UV) · P25 Phase 1 IMBE 声码器和空中接口（C），用于 OpenDMR
 - [tylerwatt12/Open25-DM32](https://github.com/tylerwatt12/Open25-DM32) - P25 firmware for the Baofeng DM-32UV
 - [MAVProxyUser/BaoFengMemoryCorruption](https://github.com/MAVProxyUser/BaoFengMemoryCorruption) - µC/OS-III (MicroC/OS-III)
