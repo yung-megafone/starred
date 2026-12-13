@@ -55,10 +55,12 @@
 
 ## C# # 
 
+- [x27/CFT](https://github.com/x27/CFT) - Custom Firmware Tuner for Uniden Scanners
 - [x27/SentinelLoader](https://github.com/x27/SentinelLoader) - Sentinel Loader for supporting the OpenScanner firmware frequency range
 
 ## C++ 
 
+- [x27/rx63](https://github.com/x27/rx63) - IDA processor module for Renesas RX63 MCU
 - [bellx2/icr30_emulator](https://github.com/bellx2/icr30_emulator) - IC-R30 emulator: the radio's own CPU (RX64M) and DSP (C5517) firmware on simulators
 - [ValveSoftware/source-sdk-2013](https://github.com/ValveSoftware/source-sdk-2013) - The 2013 edition of the Source SDK
 - [GDRETools/gdsdecomp](https://github.com/GDRETools/gdsdecomp) - Godot reverse engineering tools
@@ -111,6 +113,7 @@
 
 ## Python 
 
+- [x27/RxPy](https://github.com/x27/RxPy) - Renesas RXv1/2 architecture processor module for IDA Pro
 - [MAVProxyUser/BaoFengMemoryCorruption](https://github.com/MAVProxyUser/BaoFengMemoryCorruption) - µC/OS-III (MicroC/OS-III)
 - [disturbedkh/scanner-manager](https://github.com/disturbedkh/scanner-manager) - Unofficial companion app for the Uniden BearTracker 885 (BCT885) SD card: HPD editing, RadioReference import with user-event reconciliation, ZIP/GPS coverage simulation, and Uniden Sentinel / BT885 Up
 - [ageitgey/face_recognition](https://github.com/ageitgey/face_recognition) - The world's simplest facial recognition api for Python and the command line
