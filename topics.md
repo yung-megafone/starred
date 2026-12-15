@@ -9,9 +9,9 @@
 - [agents](#agents)
 - [ai](#ai)
 - [ai-agent](#ai-agent)
+- [ai-agents](#ai-agents)
 - [android](#android)
 - [artificial-intelligence](#artificial-intelligence)
-- [automation](#automation)
 - [claude-code](#claude-code)
 - [cli](#cli)
 - [code-quality](#code-quality)
@@ -33,12 +33,14 @@
 - [iot](#iot)
 - [java](#java)
 - [javascript](#javascript)
+- [knowledge-graph](#knowledge-graph)
 - [kotlin](#kotlin)
 - [linux](#linux)
 - [llm](#llm)
 - [lua](#lua)
 - [machine-learning](#machine-learning)
 - [mcp](#mcp)
+- [mcp-server](#mcp-server)
 - [nodejs](#nodejs)
 - [open-source](#open-source)
 - [osint](#osint)
@@ -74,6 +76,10 @@
 
 - [janus-sh/Janus](https://github.com/janus-sh/Janus) - A free coding agent in your terminal. It runs on the smartest free model that is up today.
 
+## ai-agents 
+
+- [alpkeskin/mosint](https://github.com/alpkeskin/mosint) - Evidence-graph email OSINT for investigators and AI agents: cited findings from 14 sources, breach and infostealer exposure, CLI, REST API, MCP server and Maltego.
+
 ## android 
 
 - [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
@@ -84,10 +90,6 @@
 ## artificial-intelligence 
 
 - [usestrix/strix](https://github.com/usestrix/strix) - Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.
-
-## automation 
-
-- [alpkeskin/mosint](https://github.com/alpkeskin/mosint) - An automated e-mail OSINT tool
 
 ## claude-code 
 
@@ -112,6 +114,7 @@
 
 - [GainSec/anti-crime-ecosystem-research](https://github.com/GainSec/anti-crime-ecosystem-research) - Independent research white paper by Jon “GainSec” Gaines examining the security posture of a connected public safety technology ecosystem.
 - [usestrix/strix](https://github.com/usestrix/strix) - Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.
+- [alpkeskin/mosint](https://github.com/alpkeskin/mosint) - Evidence-graph email OSINT for investigators and AI agents: cited findings from 14 sources, breach and infostealer exposure, CLI, REST API, MCP server and Maltego.
 
 ## downloader 
 
@@ -143,7 +146,7 @@
 
 ## go 
 
-- [alpkeskin/mosint](https://github.com/alpkeskin/mosint) - An automated e-mail OSINT tool
+- [alpkeskin/mosint](https://github.com/alpkeskin/mosint) - Evidence-graph email OSINT for investigators and AI agents: cited findings from 14 sources, breach and infostealer exposure, CLI, REST API, MCP server and Maltego.
 
 ## golang 
 
@@ -153,7 +156,6 @@
 
 - [usestrix/strix](https://github.com/usestrix/strix) - Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.
 - [khast3x/h8mail](https://github.com/khast3x/h8mail) - Email OSINT & Password breach hunting tool, locally or using premium services. Supports chasing down related email
-- [alpkeskin/mosint](https://github.com/alpkeskin/mosint) - An automated e-mail OSINT tool
 
 ## hacktoberfest 
 
@@ -169,7 +171,7 @@
 ## information-gathering 
 
 - [laramies/theHarvester](https://github.com/laramies/theHarvester) - E-mails, subdomains and names Harvester - OSINT
-- [alpkeskin/mosint](https://github.com/alpkeskin/mosint) - An automated e-mail OSINT tool
+- [alpkeskin/mosint](https://github.com/alpkeskin/mosint) - Evidence-graph email OSINT for investigators and AI agents: cited findings from 14 sources, breach and infostealer exposure, CLI, REST API, MCP server and Maltego.
 
 ## iot 
 
@@ -183,6 +185,10 @@
 ## javascript 
 
 - [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
+
+## knowledge-graph 
+
+- [alpkeskin/mosint](https://github.com/alpkeskin/mosint) - Evidence-graph email OSINT for investigators and AI agents: cited findings from 14 sources, breach and infostealer exposure, CLI, REST API, MCP server and Maltego.
 
 ## kotlin 
 
@@ -208,6 +214,11 @@
 ## mcp 
 
 - [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
+- [alpkeskin/mosint](https://github.com/alpkeskin/mosint) - Evidence-graph email OSINT for investigators and AI agents: cited findings from 14 sources, breach and infostealer exposure, CLI, REST API, MCP server and Maltego.
+
+## mcp-server 
+
+- [alpkeskin/mosint](https://github.com/alpkeskin/mosint) - Evidence-graph email OSINT for investigators and AI agents: cited findings from 14 sources, breach and infostealer exposure, CLI, REST API, MCP server and Maltego.
 
 ## nodejs 
 
@@ -224,7 +235,7 @@
 - [sharsil/mailcat](https://github.com/sharsil/mailcat) - Find existing email addresses by nickname using API/SMTP checking methods without user notification. Please, don't hesitate to improve cat's job! 🐱🔎 📬
 - [khast3x/h8mail](https://github.com/khast3x/h8mail) - Email OSINT & Password breach hunting tool, locally or using premium services. Supports chasing down related email
 - [laramies/theHarvester](https://github.com/laramies/theHarvester) - E-mails, subdomains and names Harvester - OSINT
-- [alpkeskin/mosint](https://github.com/alpkeskin/mosint) - An automated e-mail OSINT tool
+- [alpkeskin/mosint](https://github.com/alpkeskin/mosint) - Evidence-graph email OSINT for investigators and AI agents: cited findings from 14 sources, breach and infostealer exposure, CLI, REST API, MCP server and Maltego.
 
 ## others 
 
