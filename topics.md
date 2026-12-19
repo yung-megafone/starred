@@ -257,6 +257,7 @@
 
 ## others 
 
+- [skuza-oss/vodka](https://github.com/skuza-oss/vodka) - VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9
 - [x27/RxPy](https://github.com/x27/RxPy) - Renesas RXv1/2 architecture processor module for IDA Pro
 - [x27/rx63](https://github.com/x27/rx63) - IDA processor module for Renesas RX63 MCU
 - [x27/CFT](https://github.com/x27/CFT) - Custom Firmware Tuner for Uniden Scanners
