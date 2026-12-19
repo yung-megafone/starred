@@ -12,6 +12,7 @@
 - [C#](#c#)
 - [C++](#c++)
 - [Go](#go)
+- [HLSL](#hlsl)
 - [HTML](#html)
 - [Java](#java)
 - [JavaScript](#javascript)
@@ -73,6 +74,10 @@
 - [MattCheramie/GopherTrunk](https://github.com/MattCheramie/GopherTrunk) - Pure-Go, cross-platform RTL-SDR scanner and audio processing toolkit.
 - [alpkeskin/mosint](https://github.com/alpkeskin/mosint) - Evidence-graph email OSINT for investigators and AI agents: cited findings from 14 sources, breach and infostealer exposure, CLI, REST API, MCP server and Maltego.
 - [Bearcatter/bearcatter](https://github.com/Bearcatter/bearcatter) - a system for controlling, recording and managing the Uniden SDS100 and SDS200
+
+## HLSL 
+
+- [skuza-oss/vodka](https://github.com/skuza-oss/vodka) - VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9
 
 ## HTML 
 
