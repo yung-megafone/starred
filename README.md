@@ -136,7 +136,7 @@
 - [yung-megafone/Epstein-Files](https://github.com/yung-megafone/Epstein-Files) - A community index of every known download source for the Epstein Files data sets released by the U.S. Department of Justice. The data sets are preserved as released, except for documented recoveries.
 - [epstein-docs/epstein-docs.github.io](https://github.com/epstein-docs/epstein-docs.github.io) - 
 - [decompiler-explorer/decompiler-explorer](https://github.com/decompiler-explorer/decompiler-explorer) - Decompiler Explorer! Compare tools on the forefront of static analysis, now in your web browser!
-- [degenai/Dataset9](https://github.com/degenai/Dataset9) - An attempt to index the (obsfucated) Dataset 9 Files in the DOJ page to audit completeness
+- [degenai/Dataset9](https://github.com/degenai/Dataset9) - An attempt to index the (obfuscated) Dataset 9 Files in the DOJ page to audit completeness
 - [joxeankoret/diaphora](https://github.com/joxeankoret/diaphora) - Diaphora, the most advanced Free and Open Source program diffing tool.
 - [yung-megafone/SDSorter](https://github.com/yung-megafone/SDSorter) - Scanner Data Sorter for the Uniden SDS100/200 (and beyond).  Sort millions of WAV recordings into YYYY/MM/DD folders  with a single command - fast, safe, and datahoarder-friendly.
 - [yung-megafone/PulsPI](https://github.com/yung-megafone/PulsPI) - State-driven environmental and system monitor for Raspberry Pi Pico / Pico W with local LCD output, runtime command control, and extensible output logic.
