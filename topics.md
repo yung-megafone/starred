@@ -305,7 +305,7 @@
 - [epstein-docs/epstein-docs.github.io](https://github.com/epstein-docs/epstein-docs.github.io) - 
 - [GDRETools/gdsdecomp](https://github.com/GDRETools/gdsdecomp) - Godot reverse engineering tools
 - [Bearcatter/bearcatter](https://github.com/Bearcatter/bearcatter) - a system for controlling, recording and managing the Uniden SDS100 and SDS200
-- [degenai/Dataset9](https://github.com/degenai/Dataset9) - An attempt to index the (obsfucated) Dataset 9 Files in the DOJ page to audit completeness
+- [degenai/Dataset9](https://github.com/degenai/Dataset9) - An attempt to index the (obfuscated) Dataset 9 Files in the DOJ page to audit completeness
 - [pierre-josselin/payday-2-ultimate-trainer-5](https://github.com/pierre-josselin/payday-2-ultimate-trainer-5) - One of the most popular open source cheat for PAYDAY 2.
 - [x27/SentinelLoader](https://github.com/x27/SentinelLoader) - Sentinel Loader for supporting the OpenScanner firmware frequency range
 - [joxeankoret/diaphora](https://github.com/joxeankoret/diaphora) - Diaphora, the most advanced Free and Open Source program diffing tool.
