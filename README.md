@@ -12,7 +12,6 @@
 - [C#](#c#)
 - [C++](#c++)
 - [Go](#go)
-- [HLSL](#hlsl)
 - [HTML](#html)
 - [Java](#java)
 - [JavaScript](#javascript)
@@ -61,6 +60,7 @@
 
 ## C++ 
 
+- [FranklinClintonDev/gta-v-source-code-guide](https://github.com/FranklinClintonDev/gta-v-source-code-guide) - Grand Theft Auto V Source Code Guide for PC, PS4 and Xbox One.
 - [x27/rx63](https://github.com/x27/rx63) - IDA processor module for Renesas RX63 MCU
 - [bellx2/icr30_emulator](https://github.com/bellx2/icr30_emulator) - IC-R30 emulator: the radio's own CPU (RX64M) and DSP (C5517) firmware on simulators
 - [ValveSoftware/source-sdk-2013](https://github.com/ValveSoftware/source-sdk-2013) - The 2013 edition of the Source SDK
@@ -74,10 +74,6 @@
 - [MattCheramie/GopherTrunk](https://github.com/MattCheramie/GopherTrunk) - Pure-Go, cross-platform RTL-SDR scanner and audio processing toolkit.
 - [alpkeskin/mosint](https://github.com/alpkeskin/mosint) - Evidence-graph email OSINT for investigators and AI agents: cited findings from 14 sources, breach and infostealer exposure, CLI, REST API, MCP server and Maltego.
 - [Bearcatter/bearcatter](https://github.com/Bearcatter/bearcatter) - a system for controlling, recording and managing the Uniden SDS100 and SDS200
-
-## HLSL 
-
-- [skuza-oss/vodka](https://github.com/skuza-oss/vodka) - VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9
 
 ## HTML 
 
