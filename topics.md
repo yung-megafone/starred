@@ -260,6 +260,7 @@
 
 ## others 
 
+- [yung-megafone/AndSigs](https://github.com/yung-megafone/AndSigs) - 
 - [FranklinClintonDev/gta-v-source-code-guide](https://github.com/FranklinClintonDev/gta-v-source-code-guide) - Grand Theft Auto V Source Code Guide for PC, PS4 and Xbox One.
 - [x27/RxPy](https://github.com/x27/RxPy) - Renesas RXv1/2 architecture processor module for IDA Pro
 - [x27/rx63](https://github.com/x27/rx63) - IDA processor module for Renesas RX63 MCU
