@@ -260,7 +260,7 @@
 
 ## others 
 
-- [yung-megafone/AndSigs](https://github.com/yung-megafone/AndSigs) - 
+- [yung-megafone/OpenSophia](https://github.com/yung-megafone/OpenSophia) - 
 - [FranklinClintonDev/gta-v-source-code-guide](https://github.com/FranklinClintonDev/gta-v-source-code-guide) - Grand Theft Auto V Source Code Guide for PC, PS4 and Xbox One.
 - [x27/RxPy](https://github.com/x27/RxPy) - Renesas RXv1/2 architecture processor module for IDA Pro
 - [x27/rx63](https://github.com/x27/rx63) - IDA processor module for Renesas RX63 MCU
@@ -372,7 +372,6 @@
 
 - [jopohl/urh](https://github.com/jopohl/urh) - Universal Radio Hacker: Investigate Wireless Protocols Like A Boss
 - [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) - ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
-- [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
 - [usestrix/strix](https://github.com/usestrix/strix) - Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.
 
 ## sqlite 
