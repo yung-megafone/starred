@@ -260,6 +260,8 @@
 
 ## others 
 
+- [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem) - LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.
+- [whstudio123/ChipCell](https://github.com/whstudio123/ChipCell) - A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded lab.
 - [yung-megafone/OpenSophia](https://github.com/yung-megafone/OpenSophia) - 
 - [FranklinClintonDev/gta-v-source-code-guide](https://github.com/FranklinClintonDev/gta-v-source-code-guide) - Grand Theft Auto V Source Code Guide for PC, PS4 and Xbox One.
 - [x27/RxPy](https://github.com/x27/RxPy) - Renesas RXv1/2 architecture processor module for IDA Pro
