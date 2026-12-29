@@ -38,6 +38,8 @@
 
 ## C 
 
+- [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem) - LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.
+- [whstudio123/ChipCell](https://github.com/whstudio123/ChipCell) - A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded lab.
 - [va3bpf/p25-core](https://github.com/va3bpf/p25-core) - APCO P25 Phase 1 IMBE vocoder and common air interface in C, used by OpenDMR (Baofeng DM-32UV) · P25 Phase 1 IMBE 声码器和空中接口（C），用于 OpenDMR
 - [tylerwatt12/Open25-DM32](https://github.com/tylerwatt12/Open25-DM32) - P25 firmware for the Baofeng DM-32UV
 - [va3bpf/OpenDMR](https://github.com/va3bpf/OpenDMR) - Open-source replacement firmware for the Baofeng DM-32 / DM-32UV DMR radio
